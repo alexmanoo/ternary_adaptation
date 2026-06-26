@@ -1,0 +1,11 @@
+# Model
+base_model_path: "tiiuae/Falcon-E-1B-Instruct"
+checkpoint_dir: ""
+
+wandb_run_name: "falcon_e_1b_instr_gsm8k_eval_5shot"
+lm_eval_batch_size: 64
+lm_eval_num_fewshot: 5
+
+# Eval tasks
+eval_tasks:
+  - gsm8k
