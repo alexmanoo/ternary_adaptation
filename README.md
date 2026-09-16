@@ -144,3 +144,16 @@ Many language configs use `report_to: "wandb"`. ViT launchers default to `WANDB_
 ## Cluster Scripts
 
 `cluster_scripts/` and `ternary_vit/cluster_scripts/` are templates. They contain placeholders such as `<PARTITION>`, `<QOS>`, and `<GPU_TYPE>`. Set `REPO_ROOT`, `DATA_PATH`, `DATA_TAR`, and cluster-specific options before submitting jobs.
+
+## Citation
+
+If you find this work useful, please cite our paper:
+
+```bibtex
+@article{manolache2026low,
+  title={Low-Rank Ternary Adaptation for Fine-Tuning Transformers},
+  author={Manolache, Alexandru-Dragos and Li, Yunqiang and van Gemert, Jan},
+  journal={arXiv preprint arXiv:2608.24469},
+  year={2026}
+}
+```
